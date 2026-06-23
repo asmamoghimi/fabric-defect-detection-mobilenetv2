@@ -25,7 +25,9 @@ My primary motivation and real-world grounding came from **Petro Baspar Company*
 
 **Cleaning pipeline:** standardized all images to JPEG, removed duplicates via perceptual hashing (`imagehash.phash`), filtered blurry images via Laplacian-variance thresholding, and enforced RGB consistency. Split 70/20/10 → **418 train / 120 validation / 62 test** images, using `ImageDataGenerator` + `train_test_split`.
 
-> The web-scraped stock images (iStock, Freepik, Alibaba, etc.) and the Kaggle dataset are third-party content and are not mine to redistribute, and the factory photos depict a named external company's production line. For these reasons the raw `image_dataset/` folder is excluded from this repository — only my own code, notebooks, and documentation are included.
+> The raw `image_dataset/` folder is not stored in this repository directly. The full dataset (factory photos, scraped stock images, Kaggle images, and AI-generated images) is hosted separately:
+>
+> 📁 **[Full image dataset (Google Drive)](https://drive.google.com/drive/folders/1gTH_68c8opVn42y5E5CmsiSkJ-u8dKP4?usp=sharing)**
 
 ## Baselines
 
@@ -116,7 +118,7 @@ Expand the dataset with more high-quality, clearly-labeled defect images from Pe
 └── requirements.txt                    # XAI/Grad-CAM environment dependencies
 ```
 
-> `cnn_iteration2_model.h5` (39MB) is excluded from this lightweight repo — too large for a portfolio repository without Git LFS. The notebook reproduces it from scratch on rerun. The raw `image_dataset/` folder is excluded for the licensing/privacy reasons noted in the Dataset section above.
+> `cnn_iteration2_model.h5` (39MB) is excluded from this lightweight repo — too large for a portfolio repository without Git LFS. The notebook reproduces it from scratch on rerun. The raw `image_dataset/` folder is hosted on Google Drive rather than committed directly (see the Dataset section above for the link).
 
 ## Tech Stack
 
